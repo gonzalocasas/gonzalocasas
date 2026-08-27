@@ -1,5 +1,3 @@
-# Gonzalo Casas
-
 **Software engineer & lecturer at Gramazio Kohler Research, ETH Zürich**
 
 End-to-end software engineering spanning **electronics and robotics, distributed systems and web technologies, computational geometry and algorithmic design**.
